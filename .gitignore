@@ -1,0 +1,31 @@
+# Dependencies
+web/node_modules/
+
+# Next.js
+web/.next/
+web/out/
+
+# Build
+web/public/wasm/*.wasm
+web/public/wasm/*.js
+web/public/wasm/*.d.ts
+web/public/wasm/package.json
+web/public/wasm/.gitignore
+
+# Rust
+crates/tracer/target/
+
+# OS
+.DS_Store
+*.swp
+
+# Cypress
+web/cypress/videos/
+web/cypress/screenshots/
+
+# TypeScript
+web/tsconfig.tsbuildinfo
+
+# Env
+.env
+.env.local
